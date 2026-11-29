@@ -97,7 +97,7 @@ Correct!
 - [x] Add the three-hint guessing loop and answer checking
 - [ ] Add a dropdown or autofill for guesses
 - [x] Add a Swing window with images
-- [ ] Record the demo video
+- [x] Record the demo video
 
 ## Future Plans
 
