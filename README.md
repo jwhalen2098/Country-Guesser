@@ -4,7 +4,7 @@ A daily console game where you get three hints and try to guess a country
 
 ## The Problem
 
-Every day the program picks a country based on the date and gives the player hints. The player tries to guess which country it is. Right now the goal is to have it run in the terminal, with a possible upgrade later, and to make sure it runs completely error free.
+There are very many daily guessing games like Wordle and GeoGuesser so I wanted to create somthing similiar I could play everyday. Every day the program picks a country based on the date and gives the player hints. The player then tries to guess which country it is.
 
 ## How It Works
 
@@ -25,25 +25,47 @@ Documents:
 
 ## Setup and Running
 
-**Requirements:** Java JDK 25. 
+**Requirements:** 
 
-1. Clone the repo:
+- Java JDK 25. Install the **full JdK**, not a headless one because the window version needs Java's graphics libraries.
+- For the window version you just need a computer with a desktop. The console version needs nothing extra.
+
+**1. Clone the repo:**
+
    ```
    git clone https://github.com/jwhalen2098/Country-Guesser.git
    ```
-2. Go into the folder:
+
    ```
    cd Country-Guesser
    ```
-3. Compile:
+
+**2. Compile:**
+
    ```
    javac -d out src/*.java
    ```
-4. Run the Swing Window:
-   ```
-   java -cp out GameWindow
-   ```
-Run the commands from the repo's root folder because the landmark images are stored in 'resources/images/', otherwise the photos won't show up.
+
+**3. Run it:**
+
+Run these from the repo's root folder (`Country-Guesser`), because the game looks for photos at `resources/images/`. If you run it from another folder, the game still works but no picture appears.
+
+*Window version:*
+
+```
+java -cp out GameWindow
+```
+
+*Console version (works without a desktop):*
+
+```
+java -cp out Main
+```
+
+**Using IntelliJ instead:** open the `Country-Guesser` folder, then right-click `GameWindow.java` (or `Main.java`) and choose **Run**.
+
+**Running under WSL (Linux on Windows):** the window version needs the full JDK (`sudo apt install openjdk-25-jdk`) and Windows 11's built-in display support, which `wsl --update` installs. If you get a "No X11 DISPLAY" or `HeadlessException` error, run the console version instead, or run the window from Windows PowerShell or IntelliJ.
+
 
 **Example run(this is what the text displays since I can't show the Swing Window in here)** (the country changes each day):
 
@@ -83,4 +105,4 @@ Correct!
 
 ## Demo
 
-[Video walkthrough](still working on this)
+https://youtu.be/2pJG2SyIHVA
